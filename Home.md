@@ -1,20 +1,25 @@
-# Yun and Modbus-tk Example
-A Modbus TCP slave example for Yun that uses the modbus-tk library.
-## Overview
-This example uses the modbus-tk library to implement Modbus on the Yun's AR9331 processor to conserve resources on the ATmega32U4 processor. Data is passed between the two processors using the Bridge library.
+# Yun-ModbusTK-Example
+A Modbus TCP slave example for Arduino Yun that uses the modbus-tk library.
 
-[http://arduino.cc/en/Guide/ArduinoYun#toc16](http://arduino.cc/en/Guide/ArduinoYun#toc16)
+##Overview
+
+This example uses the modbus-tk library to implement Modbus on the Yun's AR9331 processor to conserve resources on the ATmega32u4 processor. Data is passed between the two processors using the Bridge library.
+
+http://arduino.cc/en/Guide/ArduinoYun#toc16
 
 Data is passed to external Modbus masters using the modbus-tk library.
 
-[https://code.google.com/p/modbus-tk](https://code.google.com/p/modbus-tk)
+https://code.google.com/p/modbus-tk
 
-Once installed, the modbus_tcp_slave.py script is configured and launched from the Arduino sketch. This example uses only Holding Register (float). Other encodings can be implemented by modifying the Python script.
+##Installation
 
-## Setup
 1. Complete the initial Yun setup (http://arduino.cc/en/Guide/ArduinoYun)
 2. Copy the modbus-tk library to a microSD card or jump drive and follow the installation instructions, also copy the modbus_tcp_slave.py script
 3. Upload and run the example sketch
 
-## Performance
+##Usage
+Once installed, the modbus_tcp_slave.py script is configured and launched from the Arduino sketch. This example uses only Holding Register (float). Other encodings can be implemented by modifying the Python script.
+
+##Performance
+
 On the AVR side the sketch uses about 57% of progam storage space. On the OpenWrt side the bridge and slave scripts consume about 25% of memory and 20% CPU.
